@@ -1,0 +1,604 @@
+body {
+    margin: 0px;
+    padding: 0;
+    background-color: #282828;
+    color: white;
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+}
+
+
+
+.img2 {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 20;
+
+}
+
+.title {
+    position: absolute;
+    left: 100px;
+    top: 130px;
+    z-index: 30;
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    font-size: 4em;
+    margin-top: -50px;
+    margin-bottom: 15px;
+    margin-left: 20px;
+    font-weight: bold;
+    color: #92bf24;
+    letter-spacing: -3px;
+    text-shadow: 2px 2px #545454;
+
+}
+
+.subtitle {
+    position: absolute;
+    left: 180px;
+    top: 160px;
+    z-index: 30;
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    font-size: 1.2em;
+    text-shadow: 1px 1px #545454;
+    color: #999999;
+
+}
+
+.nav-out {
+    position: absolute;
+    display: flex;
+    justify-content: end;
+    left: 420px;
+    right: 0;
+    z-index: 200;
+
+
+}
+
+.img0 {
+    float: left;
+    position: absolute;
+    margin: 0px;
+
+
+}
+
+.nav-in {
+    display: flex;
+    gap: 280px;
+    z-index: 20;
+
+}
+
+.navBar {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+
+.socialmedia {
+    display: flex;
+    gap: 5px;
+    padding: 5px;
+    padding-right: 80px;
+}
+
+.menu {
+    text-decoration: none;
+    color: white;
+    font-size: small;
+}
+
+.para-1 {
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    color: #888888;
+    font-weight: 300;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+}
+
+.img1 {
+    position: relative;
+}
+
+.description-2 {
+    position: absolute;
+    left: 650px;
+    top: 120px;
+    height: 400px;
+    width: 600px;
+    z-index: 150;
+    float: right;
+    text-align: right;
+    color: #ffffff;
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+}
+
+.btn-1 {
+    height: 50px;
+    width: 170px;
+    font-size: 15px;
+    font-weight: 250;
+    background-color: #92bf24;
+    color: white;
+    border: 0cap;
+}
+
+/* ----------------------------------------------------------------------------------------------- */
+
+.mn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    width: 70px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 500;
+}
+
+.hoveringHome {
+    height: 60px;
+    width: 80px;
+    position: absolute;
+    background-color: #699202;
+    z-index: 2;
+    transform: skew(23deg);
+    display: none;
+}
+
+#home:hover .menu {
+    color: yellow;
+}
+
+#home:hover .hoveringHome {
+    display: block;
+}
+
+/* ---------------------------------------------------------- */
+#services:hover .menu {
+    color: yellow;
+}
+
+#services:hover .hoveringHome {
+    display: block;
+}
+
+/* ----------------------------------------------------------- */
+#packages:hover .menu {
+    color: yellow;
+}
+
+#packages:hover .hoveringHome {
+    display: block;
+}
+
+/* ----------------------------------------------------------- */
+#about:hover .menu {
+    color: yellow;
+}
+
+#about:hover .hoveringHome {
+    display: block;
+}
+
+/* ------------------------------------------------------------- */
+#contact:hover .menu {
+    color: yellow;
+}
+
+#contact:hover .hoveringHome {
+    display: block;
+}
+
+/* ----------------------------------------------------------------- */
+
+.separater {
+    background: url(../images/templatemo_separateline.png) no-repeat;
+    background-position: right;
+    height: 40px;
+    font-size: 20px;
+    color: #282828;
+    line-height: 40px;
+    min-width: 140px;
+    font-weight: bold;
+    margin: 50px 0px;
+}
+
+
+.separater span {
+    float: right;
+    margin-right: 160px;
+}
+
+main {
+    margin: 0px 100px 0px 100px;
+}
+
+header {
+    margin-bottom: 100px;
+
+}
+
+/* --------------------------------pages2---------------------------------------- */
+.serve {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    grid-gap: 20px;
+}
+
+.service-1 {
+    position: relative;
+    width: 100%;
+}
+
+.frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.frame img {
+    width: 100%;
+
+    display: block;
+}
+
+.service {
+    margin-top: 50px;
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.morebutton {
+    height: 40px;
+    width: 100px;
+    border: 1px solid #888888;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.morebutton a {
+    text-decoration: none;
+    color: white;
+}
+
+.service-title {
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    color: #91bf24;
+    font-weight: bold;
+    margin-top: 0px;
+}
+
+.service-title p {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.service-subtitle p {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.service-subtitle {
+    width: 100%;
+    color: #ffffff;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.service-text {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+    text-align: center;
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    color: #888888;
+    font-weight: 300;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+}
+
+.service-text p {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+
+
+
+
+
+
+
+.packages {
+    text-align: center;
+    font-size: 36px;
+    color: #fff;
+    line-height: 44px;
+}
+
+.sub-content {
+    font-size: 24px;
+    color: #6d950c;
+    text-align: center;
+}
+
+.pricing-section {
+    display: flex;
+    gap: 40px;
+}
+
+.pricing-table {
+    position: relative;
+
+
+}
+
+.price-title {
+    font-size: 30px;
+    font-weight: 700;
+    padding-top: 20px;
+}
+
+.pricing-box {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+
+}
+
+.sign {
+    font-size: 28px;
+    color: #597d01;
+    font-weight: bold;
+    float: left;
+    padding: 10px 0px 0px 0px;
+    margin-top: -20px;
+}
+
+.price {
+    color: #597d01;
+    font-weight: bold;
+    float: left;
+    padding: 10px 0px 0px 0px;
+    font-size: 50px;
+    margin-top: -20px;
+}
+
+.month {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    float: left;
+    padding: 15px 0px 0px 5px;
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    margin-top: -20px;
+}
+
+.pricing-list {
+    color: black;
+    margin-top: -20px;
+    ;
+    height: 360px;
+    width: 340px;
+    background-color: white;
+    margin-top: 0px;
+    position: relative;
+}
+
+.pricing-list-items {
+    position: absolute;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #918e8e;
+
+}
+
+.list-item {
+    background-position: left top;
+    margin: 0px;
+    border-bottom: 1px solid #e0e0e0;
+
+}
+
+.signup-div {
+    height: 40px;
+    width: 250px;
+    background-color: #92bf24;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 280px;
+    left: 45px;
+
+
+}
+
+.signup {
+    text-decoration: none;
+    color: #597d01;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/*-------------------------------page-4------------------------------------------------ */
+.about-inner-div {
+    display: flex;
+    gap: 10px;
+
+}
+
+.about-title {
+    float: left;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 38px;
+}
+
+.about-subtitle {
+    float: left;
+    width: 100%;
+    font-size: 22px;
+    color: #91bf24;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.about-description,
+.about-list-div {
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    color: #888888;
+    font-weight: 300;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+}
+
+
+.contact-info {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+}
+
+.contact-title {
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: center;
+}
+
+.contact-subtitle {
+    width: 100%;
+    font-size: 22px;
+    color: #91bf24;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+input {
+    width: 100%;
+    background: #282828;
+    border: 1px solid #393939;
+    padding: 7px 10px;
+    margin: 0px 0px 10px 0px;
+    height: 25px;
+}
+
+textarea {
+    width: 100%;
+    background: #282828;
+    border: 1px solid #393939;
+    padding: 7px 10px;
+    margin: 0px 0px 10px 0px;
+    height: 200px;
+
+}
+
+form button {
+    background: #92bf24;
+    border: none;
+    border-radius: 0px;
+    color: #3d5602;
+    font-weight: 700;
+    height: 30px;
+    width: 80px;
+
+
+    display: inline-block;
+    margin-bottom: 0;
+    font-weight: 600;
+    text-align: center;
+
+    cursor: pointer;
+    background-image: none;
+    border: 1px solid transparent;
+    white-space: nowrap;
+    padding: 6px 12px;
+    font-size: 14px;
+
+}
+
+.contact-map img {
+    z-index: 200;
+    position: relative;
+
+}
+
+.contact-map {
+    position: relative;
+    width: 60%;
+    height: 365px;
+    z-index: 200px;
+
+}
+
+.contact-form {
+    width: 40%;
+    position: relative;
+
+}
+
+.contact-map iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+
+
+
+}
+
+.templatemo_footer {
+    background: #222222;
+    padding: 10px 200px;
+    margin-top: 30px;
+    margin: auto;
+}
+
+.footer-content {
+    font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    color: #888888;
+    font-weight: 300;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -webkit-text-size-adjust: 100%;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {}

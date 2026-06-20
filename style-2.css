@@ -1,0 +1,170 @@
+/* Mobile */
+@media (max-width:768px) {
+    main {
+        margin: 0 15px;
+    }
+
+    .img0 {
+        width: 200px;
+        height: 20px;
+        float: left;
+        /* position: absolute; */
+
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* ------------------------------------------------------------------------------------------- */
+
+    /* Navbar */
+    .nav-out {
+        position: static;
+        width: 100%;
+    }
+
+    .img0 {
+        float: left;
+        position: absolute;
+        margin: 0px;
+        width: 50%;
+        z-index: -20;
+    }
+
+    .nav-in {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+        background: #222;
+        padding: 10px;
+    }
+
+    .navBar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .socialmedia {
+        padding-right: 0;
+    }
+
+    /* Hero section */
+
+    .title {
+        position: static;
+        text-align: center;
+        margin: 20px 0 0;
+        font-size: 3rem;
+    }
+
+    .subtitle {
+        position: static;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .img2 {
+        display: none;
+    }
+
+    .description-2 {
+        position: static;
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .description-2 h1 {
+        font-size: 30px !important;
+    }
+
+    .description-2 h2 {
+        font-size: 18px !important;
+    }
+
+    .btn-1 {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    /* Services */
+
+    .serve {
+        grid-template-columns: 1fr;
+    }
+
+    .service img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Packages */
+
+    .pricing-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-table {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .pricing-list {
+        width: 100%;
+    }
+
+    .pricingbg img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* About */
+
+    .about-inner-div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-img img {
+        max-width: 200px;
+    }
+
+    /* Contact */
+
+    .contact-info {
+        flex-direction: column;
+    }
+
+    .contact-form,
+    .contact-map {
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-map {
+        height: 300px;
+    }
+
+}
