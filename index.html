@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Robotic</title>
         <link rel="stylesheet" href="style.css">
-        <!-- <link rel="stylesheet" href="style-2.css"> -->
+        <link rel="stylesheet" href="style-2.css">
     </head>
     <body>
         <!-- Navbar -->
@@ -14,17 +14,43 @@
                 <img src="./images/templatemo_menubg.png" alt width="1000px"
                     height="60px" class="img0">
                 <div class="nav-in">
+                    <input type="checkbox" id="menu-toggle">
+
+                    <label for="menu-toggle" class="hamburger">
+                        &#9776;
+                    </label>
 
                     <div class="navBar">
                         <div id="home" class="mn"><a class="menu"
                                 href="#home-section"
                                 style="z-index: 3;"><span>HOME</span></a><div
                                 class="hoveringHome"></div></div>
-                        <div id="services" class="mn"><a class="menu"
+
+                        <div id="services" class="mn dropdown">
+                            <a class="menu"
                                 href="#services-section"
-                                style="z-index: 3;"><span>SERVICES</span></a>
-                            <div
-                                class="hoveringHome"></div></div>
+                                style="z-index: 3;">
+                                <span style="font-size: 11px;">SERVICES <svg
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        width="8" height="8" fill="currentColor"
+                                        class="bi bi-caret-down-fill"
+                                        viewBox="0 0 16 16">
+                                        <path
+                                            d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+                                    </svg></span>
+                            </a>
+                            <div class="dropdown-content">
+                                <a href="services/transportation.html">Smart
+                                    Transportation</a>
+                                <a href="services/energy.html">Renewable
+                                    Energy</a>
+                                <a href="services/governance.html">Digital
+                                    Governance</a>
+                            </div>
+                            <div class="hoveringHome">
+                            </div>
+                        </div>
+
                         <div id="packages" class="mn"><a class="menu"
                                 href="#packages-section"
                                 style="z-index: 3;"><span>PACKAGES</span></a><div
@@ -57,8 +83,7 @@
         <div class="header-images">
             <div class="img1">
                 <div>
-                    <img src="./images/templatemo_header.jpg" alt height="565px"
-                        width="1350px">
+                    <img src="./images/templatemo_header.jpg">
                 </div>
                 <div class="description-2">
                     <h1
@@ -90,9 +115,10 @@
             <div class="img2">
                 <img src="./images/templatemo_header.png" width="1351px"
                     height="565px">
+
             </div>
         </div>
-        <div>
+        <div class="robotic-title">
             <div class="title"><span
                     style="color: #BBBBBB;">RO</span>BOTIC</div>
             <div class="subtitle">New Urban City</div>
@@ -103,6 +129,10 @@
         <!-- page 2 start -->
 
         <section id="services-section">
+            <div>
+                <p class="packages">OUR SERVICES</p>
+                <p class="sub-content">INNOVATIVE SOLUTIONS FOR SMART CITIES</p>
+            </div>
             <div class="serve">
                 <div class="service">
                     <div class="service-1">
@@ -131,7 +161,9 @@
                             faster and safer travel for citizens. </p>
                         <div class="clear"></div>
                     </div>
-                    <div class="morebutton"><a href="#">READ MORE</a></div>
+                    <div class="morebutton"><a
+                            href="services/transportation.html">READ
+                            MORE</a></div>
                 </div>
                 <div class="service">
                     <div class="service-title"><p>RENEWABLE ENERGY
@@ -148,7 +180,8 @@
                             generations.</p>
                         <div class="clear"></div>
                     </div>
-                    <div class="morebutton"><a href="#">READ MORE</a></div>
+                    <div class="morebutton"><a href="services/energy.html">READ
+                            MORE</a></div>
                 </div>
                 <div class="service">
                     <div class="service-1">
@@ -186,7 +219,8 @@
                             engagement.</p>
                         <div class="clear"></div>
                     </div>
-                    <div class="morebutton"><a href="#">READ MORE</a></div>
+                    <div class="morebutton"><a
+                            href="services/governance.html">READ MORE</a></div>
                 </div>
             </div>
             <div class="separater">
@@ -446,6 +480,19 @@
                 </div>
             </div>
         </div>
+        <script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute('href'))
+            .scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+    });
+});
+</script>
 
     </body>
 </html>

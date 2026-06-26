@@ -1,7 +1,8 @@
-/* Mobile */
+/* tablet */
 @media (max-width:768px) {
     main {
-        margin: 0 15px;
+        padding: 0 15px;
+        margin: 0;
     }
 
     .img0 {
@@ -9,78 +10,86 @@
         height: 20px;
         float: left;
         /* position: absolute; */
-
     }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    /* ------------------------------------------------------------------------------------------- */
 
     /* Navbar */
     .nav-out {
         position: static;
-        width: 100%;
+        width: 768px;
     }
 
     .img0 {
-        float: left;
+
         position: absolute;
         margin: 0px;
-        width: 50%;
-        z-index: -20;
+        z-index: 200;
+        height: 120px;
+        width: 650px;
+        height: 50px;
+
     }
 
     .nav-in {
-        flex-direction: column;
-        gap: 15px;
-        align-items: center;
-        background: #222;
-        padding: 10px;
+        position: relative;
+        display: flex;
+        gap: 70px;
+        z-index: 200;
     }
 
     .navBar {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
+
+        display: flex;
+        gap: 10px;
+
+    }
+
+    .img1 {
+        display: flex;
+        flex-direction: column;
+        min-height: 900px;
+    }
+
+    .img1 img {
+        position: relative;
+        width: 768px;
+        height: 350px;
+        object-fit: cover;
     }
 
     .socialmedia {
-        padding-right: 0;
+        gap: 15px;
+
+    }
+
+    .social {
+        height: 25px;
+        width: 25px;
     }
 
     /* Hero section */
 
     .title {
-        position: static;
-        text-align: center;
-        margin: 20px 0 0;
+        position: absolute;
+        top: 140px;
+        left: 270px;
         font-size: 3rem;
     }
 
     .subtitle {
-        position: static;
-        text-align: center;
-        margin-bottom: 20px;
+        position: absolute;
+        top: 160px;
+        left: 340px;
+        font-size: 1rem;
+        color: #92bf24;
+
     }
 
     .img2 {
         display: none;
     }
+
 
     .description-2 {
         position: static;
@@ -92,11 +101,13 @@
 
     .description-2 h1 {
         font-size: 30px !important;
+
     }
 
     .description-2 h2 {
         font-size: 18px !important;
     }
+
 
     .btn-1 {
         width: 100%;
@@ -107,6 +118,15 @@
 
     .serve {
         grid-template-columns: 1fr;
+    }
+
+    header {
+        margin-bottom: 100px;
+        height: auto;
+    }
+
+    #services-section {
+        margin-top: 50px;
     }
 
     .service img {
@@ -165,6 +185,137 @@
 
     .contact-map {
         height: 300px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width:420px) {
+    .img0 {
+
+        width: 375px !important;
+        object-fit: cover;
+    }
+
+    .img1 {
+        height: 750px;
+    }
+
+    /* Header Section */
+    .img1 img {
+        position: relative;
+        width: 375px;
+        height: 350px;
+        object-fit: cover;
+    }
+
+    .img2 {
+        display: none;
+    }
+
+    /* ROBOTIC Title */
+    .title {
+        position: absolute;
+        top: 50px;
+        left: 120px;
+        z-index: 100;
+        font-size: 2.2rem;
+        margin: 0;
+    }
+
+    .subtitle {
+        position: absolute;
+        top: 100px;
+        left: 135px;
+        z-index: 100;
+        font-size: 1rem;
+        color: #92bf24;
+        margin: 0;
+    }
+
+
+    .description-2 {
+        position: absolute;
+        top: 350px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .description-2 h1 {
+        font-size: 28px !important;
+        line-height: 1.2;
+    }
+
+    .description-2 h2 {
+        font-size: 16px !important;
+        line-height: 1.4;
+    }
+
+    .description-2 p {
+        font-size: 13px;
+    }
+
+    .btn-1 {
+        width: 180px;
+        margin-top: 10px;
+    }
+
+    header {
+        margin-bottom: 50px;
+    }
+
+    #services-section {
+        margin-top: 120px;
+        ;
+    }
+
+    .service-subtitle {
+        font-size: 12px;
+    }
+
+    .nav-out {
+        position: relative;
+        width: 100%;
+        left: 0;
+    }
+
+    .nav-in {
+        position: relative;
+
+    }
+
+    /* Hamburger icon */
+    .hamburger {
+        display: block;
+        position: absolute;
+        top: 10px;
+        right: 20px;
+        z-index: 1000;
+    }
+
+    /* Hide navbar initially */
+    .navBar {
+        display: none;
+    }
+
+    /* Show navbar when hamburger clicked */
+    #menu-toggle:checked~.navBar {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        width: 180px;
+        background: #282828;
+        padding: 15px;
+        gap: 5px;
+        z-index: 1000;
+        border-radius: 10px;
+    }
+
+    /* Hide social icons on mobile */
+    .socialmedia {
+        display: none;
     }
 
 }

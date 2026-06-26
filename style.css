@@ -4,6 +4,42 @@ body {
     background-color: #282828;
     color: white;
     font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: -20px;
+    width: 220px;
+    background: #333;
+    border-radius: 5px;
+    z-index: 1000;
+}
+
+.dropdown-content a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-bottom: 1px solid #444;
+}
+
+.dropdown-content a:hover {
+    background: #92bf24;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
 }
 
 
@@ -30,7 +66,20 @@ body {
     color: #92bf24;
     letter-spacing: -3px;
     text-shadow: 2px 2px #545454;
+    animation: titleSlide 1.5s ease-out forwards;
 
+}
+
+@keyframes titleSlide {
+    from {
+        transform: translateX(-300px) scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+    }
 }
 
 .subtitle {
@@ -42,7 +91,21 @@ body {
     font-size: 1.2em;
     text-shadow: 1px 1px #545454;
     color: #999999;
+    opacity: 0;
+    animation: subtitleSlide 1.5s ease-out 0.5s forwards;
 
+}
+
+@keyframes subtitleSlide {
+    from {
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
 }
 
 .nav-out {
@@ -90,7 +153,7 @@ body {
 .menu {
     text-decoration: none;
     color: white;
-    font-size: small;
+    font-size: 12px;
 }
 
 .para-1 {
@@ -106,6 +169,8 @@ body {
     position: relative;
 }
 
+
+
 .description-2 {
     position: absolute;
     left: 650px;
@@ -117,6 +182,20 @@ body {
     text-align: right;
     color: #ffffff;
     font: 13px / 1.85em 'Open Sans', Arial, Helvetice Neue, sans-serif;
+    animation: slideFromLeft 1.5s ease-out forwards;
+
+}
+
+@keyframes slideFromLeft {
+    from {
+        transform: translateX(100vw);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
 }
 
 .btn-1 {
@@ -124,9 +203,19 @@ body {
     width: 170px;
     font-size: 15px;
     font-weight: 250;
-    background-color: #92bf24;
-    color: white;
-    border: 0cap;
+    border-radius: 5px;
+    border: solid 1px #699202;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    color: #699202;
+    background-color: #282828;
+}
+
+.btn-1:hover {
+    transform: translateY(-5px) scale(1.1);
+    ;
+    box-shadow: 0 10px 20px rgba(146, 191, 36, 0.5);
+
 }
 
 /* ----------------------------------------------------------------------------------------------- */
@@ -140,15 +229,23 @@ body {
     border-radius: 5px;
     position: relative;
     z-index: 500;
+    transition: transform 0.3s ease;
+}
+
+.mn:hover {
+    transform: scale(1.15);
 }
 
 .hoveringHome {
     height: 60px;
     width: 80px;
     position: absolute;
+    border-radius: 6px;
     background-color: #699202;
     z-index: 2;
     transform: skew(23deg);
+
+
     display: none;
 }
 
@@ -264,11 +361,24 @@ header {
 
 .morebutton {
     height: 40px;
-    width: 100px;
+    width: 120px;
+    border-radius: 5px;
     border: 1px solid #888888;
     display: flex;
     justify-content: center;
     align-items: center;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.morebutton:hover {
+    background-color: #92bf24;
+    transform: translateY(-3px);
+    box-shadow: 0px 5px 15px rgba(146, 191, 36, 0.4);
+}
+
+.morebutton:hover a {
+    color: white;
 }
 
 .morebutton a {
@@ -397,9 +507,10 @@ header {
 .pricing-list {
     color: black;
     margin-top: -20px;
-    ;
     height: 360px;
     width: 340px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
     background-color: white;
     margin-top: 0px;
     position: relative;
@@ -423,6 +534,7 @@ header {
 .signup-div {
     height: 40px;
     width: 250px;
+    border-radius: 5px;
     background-color: #92bf24;
     color: white;
     display: flex;
@@ -431,8 +543,16 @@ header {
     position: absolute;
     top: 280px;
     left: 45px;
+    transition: all 0.4s ease;
+    cursor: pointer;
 
 
+}
+
+.signup-div:hover {
+    background-color: #a8d62f;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(146, 191, 36, 0.5);
 }
 
 .signup {
@@ -599,6 +719,24 @@ form button {
     -webkit-text-size-adjust: 100%;
 }
 
-/* Tablet */
+.pricing-table:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
 
-@media (max-width: 1024px) {}
+.img1 img {
+    height: 565px;
+    width: 1350px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 35px;
+    color: white;
+    cursor: pointer;
+}
